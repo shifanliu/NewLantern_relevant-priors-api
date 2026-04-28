@@ -1,0 +1,187 @@
+(venv) PS D:\travail\Seperate_doc\2026.4.24_NewLantern\relevant-priors-api> python evaluate.py
+Total labeled priors: 27614
+Correct: 25748
+Accuracy: 0.9324
+Missing truth labels: 0
+
+Wrong examples:
+CASE: 1555072
+STUDY: 390107
+CURRENT: CHEST 2 VIEW FRONTAL & LATRL
+PRIOR: CT thoracic spine wo con
+TRUE: True PRED: False
+--------------------------------------------------------------------------------
+CASE: 1555072
+STUDY: 2727875
+CURRENT: CHEST 2 VIEW FRONTAL & LATRL
+PRIOR: PET/CT skull to thigh int/F18
+TRUE: False PRED: True
+--------------------------------------------------------------------------------
+CASE: 1555072
+STUDY: 2882973
+CURRENT: CHEST 2 VIEW FRONTAL & LATRL
+PRIOR: Lung V/Q Scan
+TRUE: False PRED: True
+--------------------------------------------------------------------------------
+CASE: 1555072
+STUDY: 2882898
+CURRENT: CHEST 2 VIEW FRONTAL & LATRL
+PRIOR: CHEST 2 VIEW FRONTAL & LATRL
+TRUE: False PRED: True
+--------------------------------------------------------------------------------
+CASE: 1190104
+STUDY: 351074
+CURRENT: ECHO Transesophageal
+PRIOR: CT CHEST WITH CNTRST
+TRUE: True PRED: False
+--------------------------------------------------------------------------------
+CASE: 1190104
+STUDY: 351075
+CURRENT: ECHO Transesophageal
+PRIOR: CT CHEST WITHOUT CNTRST
+TRUE: True PRED: False
+--------------------------------------------------------------------------------
+CASE: 1190104
+STUDY: 1018550
+CURRENT: ECHO Transesophageal
+PRIOR: XR Chest 1V Frontal Only
+TRUE: True PRED: False
+--------------------------------------------------------------------------------
+CASE: 1573362
+STUDY: 1274107
+CURRENT: MRI ANGIO HEAD WO CONTRST
+PRIOR: CT angio carotid
+TRUE: True PRED: False
+--------------------------------------------------------------------------------
+CASE: 1444490
+STUDY: 1197634
+CURRENT: CT angio chest
+PRIOR: CT angio coronary artery
+TRUE: True PRED: False
+--------------------------------------------------------------------------------
+CASE: 1584019
+STUDY: 1427247
+CURRENT: MAM diagnostic RT with tomo
+PRIOR: MAM screen BI - diag LT
+TRUE: True PRED: False
+--------------------------------------------------------------------------------
+CASE: 1143304
+STUDY: 390107
+CURRENT: CT chest wo con
+PRIOR: CT thoracic spine wo con
+TRUE: True PRED: False
+--------------------------------------------------------------------------------
+CASE: 1143304
+STUDY: 2727875
+CURRENT: CT chest wo con
+PRIOR: PET/CT skull to thigh int/F18
+TRUE: False PRED: True
+--------------------------------------------------------------------------------
+CASE: 1143304
+STUDY: 2882973
+CURRENT: CT chest wo con
+PRIOR: Lung V/Q Scan
+TRUE: False PRED: True
+--------------------------------------------------------------------------------
+CASE: 1673243
+STUDY: 1673012
+CURRENT: US abdomen limited w/ doppler
+PRIOR: MRI cholangiography wo/w con
+TRUE: True PRED: False
+--------------------------------------------------------------------------------
+CASE: 1565193
+STUDY: 2882826
+CURRENT: CT abdomen pelvis wo con
+PRIOR: US ABDOMINAL
+TRUE: False PRED: True
+--------------------------------------------------------------------------------
+CASE: 1565193
+STUDY: 2727875
+CURRENT: CT abdomen pelvis wo con
+PRIOR: PET/CT skull to thigh int/F18
+TRUE: True PRED: False
+--------------------------------------------------------------------------------
+CASE: 1565193
+STUDY: 2882951
+CURRENT: CT abdomen pelvis wo con
+PRIOR: Abdomen
+TRUE: False PRED: True
+--------------------------------------------------------------------------------
+CASE: 1565193
+STUDY: 2882983
+CURRENT: CT abdomen pelvis wo con
+PRIOR: MRI PELVIS WO/WITH CONTRAST
+TRUE: False PRED: True
+--------------------------------------------------------------------------------
+CASE: 1565193
+STUDY: 2882849
+CURRENT: CT abdomen pelvis wo con
+PRIOR: PELVIS - 1 OR 2 VIEWS
+TRUE: False PRED: True
+--------------------------------------------------------------------------------
+CASE: 1565193
+STUDY: 2882942
+CURRENT: CT abdomen pelvis wo con
+PRIOR: ABDOMEN 2 VIEW - FLAT & UPRGHT
+TRUE: False PRED: True
+--------------------------------------------------------------------------------
+CASE: 1565193
+STUDY: 2882940
+CURRENT: CT abdomen pelvis wo con
+PRIOR: Abdomen
+TRUE: False PRED: True
+--------------------------------------------------------------------------------
+CASE: 1565193
+STUDY: 2882939
+CURRENT: CT abdomen pelvis wo con
+PRIOR: PELVIS - 1 OR 2 VIEWS
+TRUE: False PRED: True
+--------------------------------------------------------------------------------
+CASE: 1565193
+STUDY: 2882815
+CURRENT: CT abdomen pelvis wo con
+PRIOR: CT ABDOMEN WITHOUT CNTRST
+TRUE: False PRED: True
+--------------------------------------------------------------------------------
+CASE: 1565193
+STUDY: 2882819
+CURRENT: CT abdomen pelvis wo con
+PRIOR: CT ABDOMEN WITH CNTRST
+TRUE: False PRED: True
+--------------------------------------------------------------------------------
+CASE: 1565193
+STUDY: 2882884
+CURRENT: CT abdomen pelvis wo con
+PRIOR: Abdomen
+TRUE: False PRED: True
+--------------------------------------------------------------------------------
+CASE: 1513147
+STUDY: 2699339
+CURRENT: MAM screen RT with tomo
+PRIOR: LYMPHOSCINTOGRAM BREAST INJ ONLY
+TRUE: False PRED: True
+--------------------------------------------------------------------------------
+CASE: 1298901
+STUDY: 2540808
+CURRENT: MRI cervical spine wo con
+PRIOR: LUMBAR SPINE, LATERAL VIEW ONLY
+TRUE: False PRED: True
+--------------------------------------------------------------------------------
+CASE: 1298901
+STUDY: 404322
+CURRENT: MRI cervical spine wo con
+PRIOR: XR lumbar spine ap/lat flx/ext
+TRUE: False PRED: True
+--------------------------------------------------------------------------------
+CASE: 1298901
+STUDY: 1012664
+CURRENT: MRI cervical spine wo con
+PRIOR: MRI LUMBAR SPINE WITHOUT CNTRS
+TRUE: False PRED: True
+--------------------------------------------------------------------------------
+CASE: 1368045
+STUDY: 3093490
+CURRENT: MAM screen BI with tomo
+PRIOR: Dx Bilateral Combo
+TRUE: True PRED: False
+--------------------------------------------------------------------------------

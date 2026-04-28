@@ -10,12 +10,14 @@ uvicorn app:app --reload
 ```
 
 ## Endpoint
-```
+
+```bash
 POST /predict
 ```
 
 ## Example Response
 
+```bash
 {
   "predictions": [
     {
@@ -25,6 +27,7 @@ POST /predict
     }
   ]
 }
+```
 
 ## Approach
 
